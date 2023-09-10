@@ -5,7 +5,7 @@
 ![Calculator image](https://.jpeg)
 
 
-| table of Contents | pictures and text |
+| Contents | pictures and text |
  --- | --- 
 | basic prosses|  |
 | basic operations  ||
