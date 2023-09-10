@@ -9,3 +9,4 @@ __<div align="center">
 style="width:50%;">
 </a>
 </div> 
+## [Calculater](https://github.com/kawthrbww/lab1/wiki/Calculator)
